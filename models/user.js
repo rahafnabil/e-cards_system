@@ -9,6 +9,21 @@ const userSchema = new mongoose.Schema({
         type: String,
         required: true,
     },
+    name:{
+        type:String,
+        required:true
+
+    },
+    userType:{
+        type:String,
+        required: true
+    },
+    employeeId:{
+        type:String
+    },
+    pImage:{
+        type:String
+    }
 }, {timestamps: true})
 
 const User = mongoose.model('User', userSchema)

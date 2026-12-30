@@ -1,24 +1,24 @@
 {
   "name": "men-auth-template",
   "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+  "description": "After cloning the repo, open a terminal in the project folder.",
+  "keywords": [],
+  "homepage": "https://github.com/SEB-PT-10/men-auth-template#readme",
+  "bugs": {
+    "url": "https://github.com/SEB-PT-10/men-auth-template/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SEB-PT-10/men-auth-template.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
+  "author": "",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/SEB-PT-10/men-auth-template/issues"
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
-  "homepage": "https://github.com/SEB-PT-10/men-auth-template#readme",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "connect-mongo": "^6.0.0",
@@ -29,5 +29,6 @@
     "method-override": "^3.0.0",
     "mongoose": "^9.13.4",
     "morgan": "^1.12.1"
-  }
+  },
+  "devDependencies": {}
 }
